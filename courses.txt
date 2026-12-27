@@ -5,3 +5,5 @@ Available Courses
 3. Web Development
 4. Machine Learning
 5. Database Management
+6. deep learing
+7.github
