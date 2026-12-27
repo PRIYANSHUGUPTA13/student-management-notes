@@ -1,0 +1,7 @@
+Available Courses
+
+1. Java
+2. Python
+3. Web Development
+4. Machine Learning
+5. Database Management

@@ -1,0 +1,13 @@
+Student Information
+
+1. Name: Rahul
+   Roll No: 101
+   Course: Java
+
+2. Name: Priya
+   Roll No: 102
+   Course: Python
+
+3. Name: Amit
+   Roll No: 103
+   Course: Web Development
